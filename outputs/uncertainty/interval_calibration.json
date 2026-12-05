@@ -1,0 +1,70 @@
+{
+    "1": {
+        "80": {
+            "half_width_cm": 4.981815200843865,
+            "validation_records": 38780,
+            "nominal_coverage": 0.8
+        },
+        "90": {
+            "half_width_cm": 6.978366264575534,
+            "validation_records": 38780,
+            "nominal_coverage": 0.9
+        },
+        "95": {
+            "half_width_cm": 8.95892239668484,
+            "validation_records": 38780,
+            "nominal_coverage": 0.95
+        }
+    },
+    "3": {
+        "80": {
+            "half_width_cm": 7.657516993491257,
+            "validation_records": 36564,
+            "nominal_coverage": 0.8
+        },
+        "90": {
+            "half_width_cm": 10.207975193166675,
+            "validation_records": 36564,
+            "nominal_coverage": 0.9
+        },
+        "95": {
+            "half_width_cm": 12.74679079652688,
+            "validation_records": 36564,
+            "nominal_coverage": 0.95
+        }
+    },
+    "6": {
+        "80": {
+            "half_width_cm": 8.435085789682965,
+            "validation_records": 33240,
+            "nominal_coverage": 0.8
+        },
+        "90": {
+            "half_width_cm": 11.242482989003504,
+            "validation_records": 33240,
+            "nominal_coverage": 0.9
+        },
+        "95": {
+            "half_width_cm": 13.846027761407882,
+            "validation_records": 33240,
+            "nominal_coverage": 0.95
+        }
+    },
+    "12": {
+        "80": {
+            "half_width_cm": 8.621253339679978,
+            "validation_records": 26592,
+            "nominal_coverage": 0.8
+        },
+        "90": {
+            "half_width_cm": 11.346835610419433,
+            "validation_records": 26592,
+            "nominal_coverage": 0.9
+        },
+        "95": {
+            "half_width_cm": 14.032774804517715,
+            "validation_records": 26592,
+            "nominal_coverage": 0.95
+        }
+    }
+}

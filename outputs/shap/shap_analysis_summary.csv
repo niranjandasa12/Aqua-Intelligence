@@ -1,0 +1,9 @@
+model,horizon,samples,alpha,ensemble_weight,top_feature,max_reconstruction_error_cm,status
+hybridrandomforest,1,300,0.75,8.915528413956332e-17,seasonal_difference,8.704148513061227e-14,PASSED
+hybridxgboost,1,300,1.0,0.8854877510277708,seasonal_difference,1.52587890625e-05,PASSED
+hybridrandomforest,3,300,1.0,0.41094086209245545,seasonal_difference,1.2789769243681803e-13,PASSED
+hybridxgboost,3,300,1.0,0.5890591379070043,reference_forecast,9.5367431640625e-06,PASSED
+hybridrandomforest,6,300,0.75,1.0,reference_forecast,1.3145040611561853e-13,PASSED
+hybridxgboost,6,300,1.0,0.0,reference_forecast,7.62939453125e-06,PASSED
+hybridrandomforest,12,300,0.0,0.0,Reference only,0.0,PASSED
+hybridxgboost,12,300,0.5,0.68270578833849,gws_rolling_mean_12,7.62939453125e-06,PASSED
