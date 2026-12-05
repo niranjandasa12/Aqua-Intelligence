@@ -1,0 +1,37 @@
+
+# Python environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Large datasets and models
+/datasets/
+/models/
+/outputs/
+
+# Credentials
+.env
+.env.*
+.netrc
+.earthdata/
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Large binary files
+*.safetensors
+*.keras
+*.joblib
+*.h5
+*.nc
+*.nc4
+*.parquet
+*.zip
+
+# System and backup files
+.DS_Store
+.aqua_ui_backup/
+*_backup.py
+*_before_upgrade.py
+.vscode/
