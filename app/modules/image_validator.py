@@ -61,6 +61,8 @@ LABELS = VALID_LABELS + INVALID_LABELS
 @lru_cache(maxsize=1)
 def load_vision_model():
 
+    from app.modules.cloud_model_loader import ensure_clip_model
+    ensure_clip_model()
     processor = CLIPProcessor.from_pretrained(
         MODEL_PATH,
         local_files_only=True
